@@ -1,6 +1,21 @@
-SKU,Product Name,Category,Price,Stock,Review Flag
-A-101,Cotton T-Shirt,Apparel,499,18,Standardized name
-A-102,Canvas Tote Bag,Accessories,299,25,No change
-A-103,Wireless Mouse,Electronics,799,12,Exact duplicate removed
-A-104,Ceramic Mug,Home,199,,Missing stock flagged
-A-105,Notebook Set,Stationery,249,40,No change
+Product Name,SKU,Category,Variant,Price (INR),Stock Qty,Status,Product URL,Exact Duplicate?,Missing Fields
+Classic Cotton Tee,TEE-001,Apparel,S,499,25,Active,https://example.com/tee-001,No,None
+Classic Cotton Tee,TEE-001,Apparel,S,499,25,Active,https://example.com/tee-001,Yes,None
+Linen Blend Shirt,SH-002,Apparel,M,899,12,Active,https://example.com/sh-002,No,None
+Ceramic Coffee Mug,HM-003,Home & Kitchen,350 ml,249,40,Active,https://example.com/hm-003,No,None
+Canvas Tote Bag,,Accessories,Standard,299,18,Active,https://example.com/ac-005,No,SKU
+Desk Organizer,OF-006,Office,Large,399,8,Inactive,https://example.com/of-006,No,None
+Stainless Steel Bottle,KT-007,Kitchen,750 ml,599,30,Active,https://example.com/kt-007,No,None
+Minimal Wall Clock,HM-008,Home Decor,12 inch,,6,Active,https://example.com/hm-008,No,Price
+Cotton Cushion Cover,HM-009,Home Decor,16 x 16,199,55,Active,https://example.com/hm-009,No,None
+Wireless Mouse,EL-010,Electronics,Black,699,14,Active,https://example.com/el-010,No,None
+Notebook Set,ST-011,Stationery,A5 - 3 pack,179,60,Active,https://example.com/st-011,No,None
+Bamboo Serving Tray,KT-012,Kitchen,Medium,749,,Active,https://example.com/kt-012,No,Stock Qty
+Travel Pouch,AC-013,Accessories,Blue,229,22,Active,https://example.com/ac-013,No,None
+Glass Storage Jar,KT-014,Kitchen,1 L,189,32,Active,https://example.com/kt-014,No,None
+LED Study Lamp,EL-015,Electronics,White,1099,9,Active,https://example.com/el-015,No,None
+Printed Scarf,AC-016,Accessories,One Size,449,11,Inactive,https://example.com/ac-016,No,None
+Reusable Lunch Box,KT-017,Kitchen,2 compartment,329,17,Active,,No,Product URL
+Wooden Photo Frame,HM-018,Home Decor,5 x 7,279,13,Active,https://example.com/hm-018,No,None
+Gel Pen Pack,ST-019,Stationery,Pack of 5,99,75,Active,https://example.com/st-019,No,None
+Foldable Laptop Stand,OF-020,Office,Silver,899,7,Active,https://example.com/of-020,No,None

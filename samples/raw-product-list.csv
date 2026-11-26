@@ -1,7 +1,21 @@
-SKU,Product Name,Category,Price,Stock
-A-101, cotton t shirt ,Apparel,499,18
-A-102,Canvas Tote Bag,Accessories,299,25
-A-103,Wireless Mouse,Electronics,799,12
-A-103,Wireless Mouse,Electronics,799,12
-A-104, ceramic mug ,Home,199,
-A-105,Notebook Set,Stationery,249,40
+Product Name,SKU,Category,Variant,Price (INR),Stock Qty,Status,Product URL
+"  Classic Cotton Tee  ",TEE-001,apparel,S,499,25,active,https://example.com/tee-001
+"  Classic Cotton Tee  ",TEE-001,apparel,S,499,25,active,https://example.com/tee-001
+Linen Blend Shirt,SH-002,APPAREL,M,899,12,ACTIVE,https://example.com/sh-002
+Ceramic Coffee Mug,HM-003,home & kitchen,350 ml,249,40,active,https://example.com/hm-003
+Canvas Tote Bag,,accessories,Standard,299,18,active,https://example.com/ac-005
+Desk Organizer,OF-006,office,Large,399,8,inactive,https://example.com/of-006
+Stainless Steel Bottle,KT-007,kitchen,750 ml,599,30,Active,https://example.com/kt-007
+Minimal Wall Clock,HM-008,home decor,12 inch,,6,active,https://example.com/hm-008
+Cotton Cushion Cover,HM-009,HOME DECOR,16 x 16,199,55,active,https://example.com/hm-009
+Wireless Mouse,EL-010,electronics,Black,699,14,active,https://example.com/el-010
+Notebook Set,ST-011,stationery,A5 - 3 pack,179,60,active,https://example.com/st-011
+Bamboo Serving Tray,KT-012,Kitchen,Medium,749,,active,https://example.com/kt-012
+Travel Pouch,AC-013,accessories,Blue,229,22,ACTIVE,https://example.com/ac-013
+Glass Storage Jar,KT-014,kitchen,1 L,189,32,active,https://example.com/kt-014
+LED Study Lamp,EL-015,electronics,White,"1,099",9,active,https://example.com/el-015
+Printed Scarf,AC-016,Accessories,One Size,449,11,inactive,https://example.com/ac-016
+Reusable Lunch Box,KT-017,kitchen,2 compartment,329,17,active,
+Wooden Photo Frame,HM-018,home decor,5 x 7,279,13,active,https://example.com/hm-018
+Gel Pen Pack,ST-019,Stationery,Pack of 5,99,75,active,https://example.com/st-019
+Foldable Laptop Stand,OF-020,office,Silver,899,7,active,https://example.com/of-020
